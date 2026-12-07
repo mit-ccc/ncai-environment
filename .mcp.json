@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ncai-prototype": {
+      "type": "http",
+      "url": "https://prototype.ncai.chat/mcp"
+    }
+  }
+}
